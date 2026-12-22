@@ -1,4 +1,4 @@
-# Agentic AI – Learning Journey
+# Agentic AI 
 
 I am learning about Agentic AI and exploring different ways to design AI workflows using Python and Gemini API.
 
